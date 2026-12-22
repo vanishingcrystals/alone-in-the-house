@@ -1,0 +1,4 @@
+AloneInTheHouse.exe
+*.o
+assets/
+save.dat
